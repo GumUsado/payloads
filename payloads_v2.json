@@ -169,6 +169,20 @@
       "version": "v2.0",
       "category": "Games",
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd"
+    },
+    {
+      "id": "tabshifter",
+      "name": "TabShifter",
+      "filename": "tabshifter_v1.4.0.elf",
+      "url": "https://github.com/xvvulcanvx/PS5-TabShifter/releases/download/v1.4.0/TabShifter.elf",
+      "source": "https://github.com/xvvulcanvx/PS5-TabShifter/releases",
+      "source_direct": "https://github.com/xvvulcanvx/PS5-TabShifter/releases/download/v1.4.0/TabShifter.elf",
+      "asset_pattern": "^TabShifter\\.elf$",
+      "description": "QUÉ ES: mueve apps y juegos entre las pestañas Juegos y Multimedia, y oculta iconos de PlayStation. CÓMO SE USA: 1) Carga el payload. 2) Abre http://IP-de-tu-PS5:9095 en el móvil o PC, o el icono TS de Multimedia. 3) Busca la app, elige Media o Games y pulsa \"Apply & Reload PS5 UI\". FW 5.00-13.60; su autor no indica soporte para 14.xx. AVISO: modifica las bases de datos del menú; hace una copia la primera vez y se recupera con \"Restore DB Backup\". No muevas ni ocultes la app con la que haces el jailbreak: hay usuarios que dejaron de poder abrirla.",
+      "last_update": "2026-11-13",
+      "version": "v1.4.0",
+      "category": "Utilities & Tools",
+      "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f"
     }
   ]
 }
