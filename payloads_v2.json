@@ -38,7 +38,7 @@
       "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
       "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
       "asset_pattern": "^ps5debug-NG.*\\.elf$",
-      "description": "QUÉ ES: depurador que deja a otros programas leer y modificar la memoria de los juegos (trainers, trucos, menús). Por sí solo no añade nada visible. Leonida Menu lo necesita. CÓMO SE USA: cárgalo después de kstuff y antes del programa que lo use; espera al aviso de que está cargado. Los clientes de PC se conectan a la IP de la PS5, puerto 744. Sobrevive al modo reposo. FW 3.00-14.42.",
+      "description": "QUÉ ES: depurador que deja a otros programas leer y modificar la memoria de los juegos (trainers, trucos, menús). Por sí solo no añade nada visible. Lo necesitan algunos menús de mods, como Leonida Menu. CÓMO SE USA: cárgalo después de kstuff y antes del programa que lo use; espera al aviso de que está cargado. Los clientes de PC se conectan a la IP de la PS5, puerto 744. Sobrevive al modo reposo. FW 3.00-14.42.",
       "last_update": "2026-12-27",
       "version": "1.3.5",
       "category": "Monitoring & Debugging",
@@ -169,24 +169,6 @@
       "version": "v2.0",
       "category": "Games",
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd"
-    },
-    {
-      "id": "leonida-loader",
-      "name": "Leonida Menu (FW 13.60 o inferior)",
-      "source": "https://github.com/HikaruChang/LeonidaMenu/releases",
-      "asset_pattern": "^LeonidaMenu_.*\\.zip$",
-      "extract_file": "/LeonidaLoader_[^/]*\\.elf$",
-      "category": "Games",
-      "description": "QUÉ ES: menú de trucos y mods para el modo historia de GTA VI, PPSA01547 versión 01.003.001. CÓMO SE USA: solo para firmware 13.60 o inferior. 1) Carga ps5debug-NG. 2) Abre GTA VI. 3) Carga este payload con el juego ya abierto. 4) En el modo historia pulsa R3 + Derecha (cruceta) para abrir el menú. Repite el paso 3 cada vez que abras el juego. AVISO: no lo pongas en autoload, porque necesita el juego abierto. En 14.42 usa Leonida Menu Auto; otros 14.xx no son compatibles."
-    },
-    {
-      "id": "leonida-auto-1442",
-      "name": "Leonida Menu Auto (solo FW 14.42)",
-      "source": "https://github.com/HikaruChang/LeonidaMenu/releases",
-      "asset_pattern": "^LeonidaMenu_.*\\.zip$",
-      "extract_file": "/LeonidaAuto_[^/]*\\.elf$",
-      "category": "Games",
-      "description": "QUÉ ES: menú de trucos y mods para el modo historia de GTA VI, PPSA01547 versión 01.003.001. Esta variante se queda en segundo plano y mete el menú sola. CÓMO SE USA: solo para firmware 14.42. 1) Con el juego cerrado, carga ps5debug-NG (1.3.4 o superior). 2) Carga este payload una vez por arranque de la consola; necesita elfldr en el puerto 9021. 3) Abre GTA VI. 4) En el modo historia pulsa R3 + Derecha (cruceta). AVISO: guarda la partida antes de usar \"Interiors\" o \"Nearby objects\", pueden cerrar el juego."
     }
   ]
 }

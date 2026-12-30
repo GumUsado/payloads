@@ -1,25 +1,20 @@
 """Update payloads_v2.json and README.md from each payload's latest GitHub release.
 
-New binaries are written to payloads/ for the workflow to upload to this
-repository's release. Use --readme to only regenerate the README table.
+Entries always link to the author's own release; no binaries are stored here.
+Use --readme to only regenerate the README table.
 """
 import hashlib
-import io
 import json
 import os
 import re
 import sys
 import urllib.request
-import zipfile
 from pathlib import Path
 
 CATALOG = Path("payloads_v2.json")
 README = Path("README.md")
-OUT_DIR = Path("payloads")
-REPO = os.environ.get("GITHUB_REPOSITORY", "GumUsado/payloads")
-MIRROR = f"https://github.com/{REPO}/releases/download/payloads-mirror"
 KEYS = ["id", "name", "filename", "url", "source", "source_direct", "asset_pattern",
-        "extract_file", "description", "last_update", "version", "category", "checksum", "icon_key"]
+        "description", "last_update", "version", "category", "checksum", "icon_key"]
 
 
 def fetch(url, api=False):
@@ -38,46 +33,33 @@ def latest_release(source):
     return json.loads(fetch("https://api.github.com/repos/{}/{}/releases/latest".format(*match.groups()), api=True))
 
 
-def pick_asset(assets, pattern, extensions):
-    found = [a for a in assets if a["name"].lower().endswith(extensions)
+def pick_asset(assets, pattern):
+    found = [a for a in assets if a["name"].lower().endswith((".elf", ".bin"))
              and (not pattern or re.search(pattern, a["name"], re.IGNORECASE))]
     if len(found) != 1:
         raise ValueError(f"expected exactly one matching asset, got {[a['name'] for a in found]}; set asset_pattern")
     return found[0]
 
 
-def extract(data, pattern):
-    with zipfile.ZipFile(io.BytesIO(data)) as z:
-        found = [n for n in z.namelist() if re.search(pattern, n)]
-        if len(found) != 1:
-            raise ValueError(f"extract_file must match exactly one file in the zip, got {found}")
-        return z.read(found[0])
-
-
 def update(item):
     """Refresh one entry in place. It is left untouched if anything fails."""
     release = latest_release(item["source"])
-    inner = item.get("extract_file")
-    asset = pick_asset(release["assets"], item.get("asset_pattern"), (".zip",) if inner else (".elf", ".bin"))
+    asset = pick_asset(release["assets"], item.get("asset_pattern"))
     version = release["tag_name"]
-    ext = "elf" if inner else asset["name"].rsplit(".", 1)[1].lower()
+    ext = asset["name"].rsplit(".", 1)[1].lower()
     filename = re.sub(r"[^A-Za-z0-9._-]", "-", f"{item['id']}_{version}.{ext}")
-    url = f"{MIRROR}/{filename}"
+    url = asset["browser_download_url"]
     digest = (asset.get("digest") or "").removeprefix("sha256:")
-    if item.get("url") == url and (inner or not digest or digest == item.get("checksum")):
+    if item.get("url") == url and (not digest or digest == item.get("checksum")):
         return False
 
-    data = fetch(asset["browser_download_url"])
-    if digest and digest != hashlib.sha256(data).hexdigest():
-        raise ValueError("checksum does not match the one published by GitHub")
-    if inner:
-        data = extract(data, inner)
+    data = fetch(url)
     checksum = hashlib.sha256(data).hexdigest()
+    if digest and digest != checksum:
+        raise ValueError("checksum does not match the one published by GitHub")
     if ext == "elf" and not data.startswith(b"\x7fELF"):
         raise ValueError("downloaded file is not an ELF")
-    OUT_DIR.mkdir(exist_ok=True)
-    (OUT_DIR / filename).write_bytes(data)
-    item.update(filename=filename, url=url, source_direct=asset["browser_download_url"],
+    item.update(filename=filename, url=url, source_direct=url,
                 last_update=release["published_at"][:10], version=version, checksum=checksum)
     return True
 

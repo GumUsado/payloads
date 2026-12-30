@@ -24,14 +24,6 @@ jobs:
       - name: Check for new releases
         run: python3 update_payloads.py
 
-      # Upload before committing, so the catalog never points to a missing file.
-      - name: Upload binaries
-        run: |
-          [ -d payloads ] || exit 0
-          gh release view payloads-mirror >/dev/null 2>&1 ||
-            gh release create payloads-mirror --title "Payloads mirror" --notes "Copias de los payloads del catálogo. Código fuente y licencia: ver el enlace Fuente de cada payload en el README."
-          gh release upload payloads-mirror payloads/* --clobber
-
       - name: Commit catalog
         run: |
           git add payloads_v2.json README.md
