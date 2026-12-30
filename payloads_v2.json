@@ -45,6 +45,34 @@
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
     },
     {
+      "id": "kstuff-ng-fastrace-14xx",
+      "name": "kstuff-ng fastrace (FW 14.00-14.42)",
+      "filename": "kstuff-ng-fastrace-14xx_v1.06-fastrace.elf",
+      "url": "https://github.com/funniman23/kstuff-ng-fastrace/releases/download/v1.06-fastrace/kstuff-ng-fastrace-v1.06-14xx.elf",
+      "source": "https://github.com/funniman23/kstuff-ng-fastrace/releases",
+      "source_direct": "https://github.com/funniman23/kstuff-ng-fastrace/releases/download/v1.06-fastrace/kstuff-ng-fastrace-v1.06-14xx.elf",
+      "asset_pattern": "^kstuff-ng-fastrace-.*-14xx\\.elf$",
+      "description": "QUÉ ES: variante no oficial de kstuff-ng v1.06, hecha por funniman23, que busca instalar más rápido el parche FPKG en 14.xx. Hace lo mismo que kstuff-ng: permite abrir FPKG y FSELF. CÓMO SE USA: solo para firmware 14.00 a 14.42. Cárgalo el primero tras el jailbreak, EN LUGAR de kstuff-ng, nunca los dos, y espera al aviso \"FPKG patch installed successfully\". AVISO: su autor no ha medido la mejora en esta versión. Si falla, reinicia y usa kstuff-ng (FW 14.00-14.42).",
+      "last_update": "2026-12-26",
+      "version": "v1.06-fastrace",
+      "category": "System & Jailbreak",
+      "checksum": "a850af53019f16d5a16722f16a49b6f61003b300f69943d8c4e612c9d3ea18af"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "vicetuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "asset_pattern": "^ViceTuner_.*\\.elf$",
+      "description": "QUÉ ES: generación de fotogramas y desbloqueo de FPS para GTA VI 01.000.000 a 01.003.001 (PPSA01547, PPSA29660 y PPSA38500), en PS5 y PS5 Pro. También ajusta resolución, FOV y colores. CÓMO SE USA: 1) Carga kstuff. 2) Con el juego cerrado, carga este payload. 3) Abre http://IP-de-tu-PS5:6160 en el móvil, activa Frame Generation y elige un ajuste. 4) Abre el juego. AVISO: en copias originales (disco o PS Store) no hay generación de fotogramas, solo en FSELF/dump. No lo uses junto con ViceFX, FGNG ni LPZ.",
+      "last_update": "2026-12-26",
+      "version": "v2.4.4",
+      "category": "Games",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c"
+    },
+    {
       "id": "nanodns",
       "name": "nanoDNS",
       "filename": "nanodns_0.4a.elf",
@@ -59,6 +87,20 @@
       "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
     },
     {
+      "id": "vicefx",
+      "name": "ViceFX",
+      "filename": "vicefx_v1.1.2.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf",
+      "source": "https://github.com/windystrife/ps5-vicefx/releases",
+      "source_direct": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf",
+      "asset_pattern": "^ps5-vicefx-[0-9.]+\\.elf$",
+      "description": "QUÉ ES: generación de fotogramas y escalado FSR4 para GTA VI 01.003.001 (PPSA01547 y PPSA38500) y 01.002.001 (solo PPSA38500), en PS5 y PS5 Pro. CÓMO SE USA: 1) Carga kstuff y elfldr (puerto 9021). 2) Con el juego cerrado, carga este payload una vez por arranque de la consola. 3) Abre el juego. 4) Menú: L1+R1+panel táctil. Los efectos de lentes necesitan un archivo aparte (ver Fuente). AVISO: en algunas consolas con 14.10 el juego se cierra al empezar a generar fotogramas. No lo uses junto con ViceTuner, FGNG ni LPZ.",
+      "last_update": "2026-12-24",
+      "version": "v1.1.2",
+      "category": "Games",
+      "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461"
+    },
+    {
       "id": "fgng",
       "name": "FGNG",
       "filename": "fgng_v1.0.0.elf",
@@ -66,7 +108,7 @@
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
       "asset_pattern": "^ps5-fg-ng-[0-9.]+\\.elf$",
-      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, en PS5 y PS5 Pro. 30 a 60 FPS en pantallas de 60 Hz; 40 o 60 a 120 FPS en pantallas de 120 Hz. CÓMO SE USA: con el juego cerrado, carga el payload (necesita elfldr en el puerto 9021) y después abre el juego. Se ajusta en Pausa > Settings > FGNG Settings. Se carga una vez por arranque de la consola. AVISO: no lo uses junto con LPZ Framegen ni ps5-mvfg; elige solo uno.",
+      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, en PS5 y PS5 Pro. 30 a 60 FPS en pantallas de 60 Hz; 40 o 60 a 120 FPS en pantallas de 120 Hz. CÓMO SE USA: con el juego cerrado, carga el payload (necesita elfldr en el puerto 9021) y después abre el juego. Se ajusta en Pausa > Settings > FGNG Settings. Se carga una vez por arranque de la consola. AVISO: no lo uses junto con LPZ Framegen, ViceTuner, ViceFX ni ps5-mvfg; elige solo uno.",
       "last_update": "2026-12-19",
       "version": "v1.0.0",
       "category": "Games",
@@ -80,7 +122,7 @@
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
       "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
       "asset_pattern": "^lpz_framegen\\.elf$",
-      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, solo en PS5 base (no Pro). Pasa el juego de 30 a 60 FPS. CÓMO SE USA: carga primero kstuff y elfldr (puerto 9021), después este payload y por último abre el juego. Menú: mantén L1+R1+Derecha, o abre http://IP-de-tu-PS5:7979 en el móvil. Activar o desactivar: mantén L1+R1+Izquierda. AVISO: no lo uses junto con FGNG ni con otros parches de FPS o resolución.",
+      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, solo en PS5 base (no Pro). Pasa el juego de 30 a 60 FPS. CÓMO SE USA: carga primero kstuff y elfldr (puerto 9021), después este payload y por último abre el juego. Menú: mantén L1+R1+Derecha, o abre http://IP-de-tu-PS5:7979 en el móvil. Activar o desactivar: mantén L1+R1+Izquierda. AVISO: no lo uses junto con FGNG, ViceTuner, ViceFX ni con otros parches de FPS o resolución.",
       "last_update": "2026-12-16",
       "version": "v2.0",
       "category": "Games",
