@@ -28,6 +28,12 @@ https://raw.githubusercontent.com/GumUsado/payloads/main/payloads_v2.json
 | **LPZ Framegen** | `v2.0` | QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, solo en PS5 base (no Pro). Pasa el juego de 30 a 60 FPS. CÓMO SE USA: carga primero kstuff y elfldr (puerto 9021), después este payload y por último abre el juego. Menú: mantén L1+R1+Derecha, o abre http://IP-de-tu-PS5:7979 en el móvil. Activar o desactivar: mantén L1+R1+Izquierda. AVISO: no lo uses junto con FGNG (ninguna versión), ViceTuner, ViceFX ni con otros parches de FPS o resolución. | `2026-12-16` | [Fuente](https://github.com/Lilpez/LPZ-Framegen/releases) | [Descargar](https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf) |
 <!-- PAYLOADS_END -->
 
+## Regla: solo enlaces externos
+
+Todos los payloads deben apuntar a la release del GitHub de su autor. Este repositorio no
+guarda binarios: si un payload necesitara una copia alojada aquí (por ejemplo, porque solo se
+publica dentro de un `.zip`), no se añade.
+
 ## Añadir un payload
 
 Añade una entrada a `payloads` en `payloads_v2.json` en `main`. El workflow
@@ -43,8 +49,6 @@ Añade una entrada a `payloads` en `payloads_v2.json` en `main`. El workflow
 }
 ```
 
-El workflow completa la versión, la fecha, el checksum y la URL. Las descargas apuntan
-siempre a la release del autor: este repositorio no guarda ningún binario. No cambies el `id` una vez publicado.
+El workflow completa la versión, la fecha, el checksum y la URL. No cambies el `id` una vez publicado.
 Si la release tiene varios `.elf`/`.bin`, indica cuál con `asset_pattern` (regex).
-Solo sirven payloads cuyo autor publica el `.elf` o `.bin` suelto, no dentro de un `.zip`.
 La descripción admite hasta 1023 bytes en Payload Manager.
