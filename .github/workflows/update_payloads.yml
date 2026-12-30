@@ -1,0 +1,39 @@
+name: Update payloads
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-payloads
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for new releases
+        run: python3 update_payloads.py
+
+      # Upload before committing, so the catalog never points to a missing file.
+      - name: Upload binaries
+        run: |
+          [ -d payloads ] || exit 0
+          gh release view payloads-mirror >/dev/null 2>&1 ||
+            gh release create payloads-mirror --title "Payloads mirror" --notes "Copias de los payloads del catálogo. Código fuente y licencia: ver el enlace Fuente de cada payload en el README."
+          gh release upload payloads-mirror payloads/* --clobber
+
+      - name: Commit catalog
+        run: |
+          git add payloads_v2.json README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update payload catalog"
+          git push

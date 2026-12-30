@@ -1,0 +1,20 @@
+{
+  "name": "GumUsado PS5 Payloads",
+  "icons_url": "icons.json",
+  "payloads": [
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz-framegen_v2.0.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+      "asset_pattern": "^lpz_framegen\\.elf$",
+      "description": "Frame generation (30 -> 60 FPS) for PPSA38500 01.002.001 on base PS5. PS5 Pro not supported",
+      "last_update": "2026-12-16",
+      "version": "v2.0",
+      "category": "Games",
+      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd"
+    }
+  ]
+}
