@@ -17,6 +17,20 @@
       "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b"
     },
     {
+      "id": "qssr-bridge",
+      "name": "QSSR Bridge",
+      "filename": "qssr-bridge_v0.3.1.elf",
+      "url": "https://github.com/mtp-24/qssr-bridge/releases/download/v0.3.1/qssr-bridge.elf",
+      "source": "https://github.com/mtp-24/qssr-bridge/releases",
+      "source_direct": "https://github.com/mtp-24/qssr-bridge/releases/download/v0.3.1/qssr-bridge.elf",
+      "asset_pattern": "^qssr-bridge\\.elf$",
+      "description": "QUÉ ES: activa el reescalado QSSR de Sony en PS5 normal (en pruebas). Juegos: GTA VI 01.002.001, FF7 Rebirth 01.080 (modo Rendimiento), Stellar Blade 01.014.001 (Equilibrado), Silent Hill 2 01.006/01.007 y Pragmata 01.200.000. CÓMO SE USA: 1) Copia libScePsmlMfsr2b.prx, sacado de un juego tuyo (no viene incluido), a /data/qssr-bridge/. 2) Carga el payload una vez por arranque. 3) Abre el juego. L3 + izquierda lo activa o desactiva; L3 + arriba/abajo cambia la nitidez. Ajustes en http://IP-de-tu-PS5:8716. AVISO: visto funcionar solo en FW 14.42. Con otra versión del juego no se activa. Puede chocar con otros mods. Haz copia de tus partidas.",
+      "last_update": "2027-01-01",
+      "version": "v0.3.1",
+      "category": "Games",
+      "checksum": "6b120f6f409e8a9e74887c7b96e960a55ede80b1eb06fe9ae03c817da316958b"
+    },
+    {
       "id": "fgng",
       "name": "FGNG",
       "filename": "fgng_v1.0.1.elf",
