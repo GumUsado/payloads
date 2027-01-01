@@ -3,6 +3,34 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "patchdl",
+      "name": "PatchDL",
+      "filename": "patchdl_v0.3.22.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
+      "asset_pattern": "^patchdl_[0-9.]+\\.elf$",
+      "description": "QUÉ ES: busca, descarga e instala las actualizaciones oficiales de los juegos de PS5 y PS4 instalados desde disco o PS Store. No descarga juegos ni actualiza el sistema. CÓMO SE USA: carga el payload y abre en el móvil o PC la dirección que muestra el aviso (http://IP-de-tu-PS5:12880). Elige un juego y pulsa Update; en Other versions puedes escoger otra versión. FW 1.00-14.42. AVISO: comprueba antes que tus mods funcionan con la versión nueva, y no uses \"Update all\" si quieres conservar alguna.",
+      "last_update": "2027-01-01",
+      "version": "v0.3.22",
+      "category": "Utilities & Tools",
+      "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b"
+    },
+    {
+      "id": "fgng",
+      "name": "FGNG",
+      "filename": "fgng_v1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "asset_pattern": "^ps5-fg-ng-[0-9.]+\\.elf$",
+      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, en PS5 y PS5 Pro. 30 a 60 FPS en pantallas de 60 Hz; 40 o 60 a 120 FPS en pantallas de 120 Hz. CÓMO SE USA: con el juego cerrado, carga el payload (necesita elfldr en el puerto 9021) y después abre el juego. Se ajusta en Pausa > Settings > FGNG Settings. Se carga una vez por arranque de la consola. AVISO: no lo uses junto con LPZ Framegen, ViceTuner, ViceFX ni ps5-mvfg; elige solo uno.",
+      "last_update": "2026-12-31",
+      "version": "v1.0.1",
+      "category": "Games",
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22"
+    },
+    {
       "id": "prospero-sunshine",
       "name": "ProsperoSunshine",
       "filename": "prospero-sunshine_v1.0.0.elf",
@@ -15,20 +43,6 @@
       "version": "v1.0.0",
       "category": "Networking & Servers",
       "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00"
-    },
-    {
-      "id": "patchdl",
-      "name": "PatchDL",
-      "filename": "patchdl_v0.3.20.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
-      "asset_pattern": "^patchdl_[0-9.]+\\.elf$",
-      "description": "QUÉ ES: busca, descarga e instala las actualizaciones oficiales de los juegos de PS5 y PS4 instalados desde disco o PS Store. No descarga juegos ni actualiza el sistema. CÓMO SE USA: carga el payload y abre en el móvil o PC la dirección que muestra el aviso (http://IP-de-tu-PS5:12880). Elige un juego y pulsa Update; en Other versions puedes escoger otra versión. FW 1.00-14.42. AVISO: comprueba antes que tus mods funcionan con la versión nueva, y no uses \"Update all\" si quieres conservar alguna.",
-      "last_update": "2026-12-28",
-      "version": "v0.3.20",
-      "category": "Utilities & Tools",
-      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae"
     },
     {
       "id": "ps5debug-ng",
@@ -141,20 +155,6 @@
       "version": "v1.0.0-lsfg4",
       "category": "Games",
       "checksum": "317e7404c04c028a64cbbafd2622be723bc7840c0940fca128adf61184682b97"
-    },
-    {
-      "id": "fgng",
-      "name": "FGNG",
-      "filename": "fgng_v1.0.0.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-      "asset_pattern": "^ps5-fg-ng-[0-9.]+\\.elf$",
-      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, en PS5 y PS5 Pro. 30 a 60 FPS en pantallas de 60 Hz; 40 o 60 a 120 FPS en pantallas de 120 Hz. CÓMO SE USA: con el juego cerrado, carga el payload (necesita elfldr en el puerto 9021) y después abre el juego. Se ajusta en Pausa > Settings > FGNG Settings. Se carga una vez por arranque de la consola. AVISO: no lo uses junto con LPZ Framegen, ViceTuner, ViceFX ni ps5-mvfg; elige solo uno.",
-      "last_update": "2026-12-19",
-      "version": "v1.0.0",
-      "category": "Games",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
     },
     {
       "id": "lpz-framegen",
