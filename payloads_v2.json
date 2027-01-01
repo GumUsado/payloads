@@ -24,7 +24,7 @@
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
       "asset_pattern": "^ps5-fg-ng-[0-9.]+\\.elf$",
-      "description": "QUÉ ES: generación de fotogramas para PPSA38500 versión 01.002.001, en PS5 y PS5 Pro. 30 a 60 FPS en pantallas de 60 Hz; 40 o 60 a 120 FPS en pantallas de 120 Hz. CÓMO SE USA: con el juego cerrado, carga el payload (necesita elfldr en el puerto 9021) y después abre el juego. Se ajusta en Pausa > Settings > FGNG Settings. Se carga una vez por arranque de la consola. AVISO: no lo uses junto con LPZ Framegen, ViceTuner, ViceFX ni ps5-mvfg; elige solo uno.",
+      "description": "QUÉ ES: generación de fotogramas para GTA VI 01.002.001 y 01.003.001, en PS5 y PS5 Pro, FW hasta 14.42. Modos MOTION y FSR3. CÓMO SE USA: 1) Carga elfldr (puerto 9021). 2) Cierra el juego y espera un minuto. 3) Carga este payload una vez por arranque. 4) Abre el juego y ajústalo en Pausa > Settings > FGNG Settings. AVISO: no lo uses con otra versión de FGNG, LPZ Framegen, ViceTuner, ViceFX ni ps5-mvfg. Envía informes a sus autores (modelo, firmware, ajustes y registros); se apaga en Tools > Send Reports. En algunas consolas el juego se cierra al empezar, y en FW 14.42 puede no activarse con 01.003.001.",
       "last_update": "2026-12-31",
       "version": "v1.0.1",
       "category": "Games",
