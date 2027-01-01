@@ -8,6 +8,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -30,7 +31,17 @@ def latest_release(source):
     match = re.match(r"https://github\.com/([^/]+)/([^/]+)", source)
     if not match:
         raise ValueError(f"unsupported source: {source}")
-    return json.loads(fetch("https://api.github.com/repos/{}/{}/releases/latest".format(*match.groups()), api=True))
+    api = "https://api.github.com/repos/{}/{}/releases".format(*match.groups())
+    try:
+        return json.loads(fetch(f"{api}/latest", api=True))
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+    # /latest ignores pre-releases: use the newest one when the author publishes nothing else
+    releases = [r for r in json.loads(fetch(f"{api}?per_page=10", api=True)) if not r["draft"]]
+    if not releases:
+        raise ValueError("no releases found")
+    return max(releases, key=lambda r: r["published_at"])
 
 
 def pick_asset(assets, pattern):
